@@ -7,3 +7,4 @@ code1-tinystories/model/tokenizer.json
 
 # Keys and WiFi passwords. Copy secrets.example.h to secrets.h.
 secrets.h
+platformio_local.ini
